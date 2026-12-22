@@ -1,0 +1,3 @@
+workers=1 writes=300 throughput=9323.4/s median=0.042ms p95=0.119ms
+workers=4 writes=300 throughput=6430.9/s median=0.028ms p95=3.169ms
+workers=8 writes=300 throughput=15227.4/s median=0.008ms p95=2.030ms
